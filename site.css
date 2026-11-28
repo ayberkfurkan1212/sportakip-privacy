@@ -283,3 +283,9 @@ footer a{display:inline-block;padding:10px 0}
 .pencere-notu{padding:18px 22px;border-radius:16px;background:#1B2A4C;border-left:5px solid var(--lime);color:var(--night-ink)}
 .pencere-notu b{display:block;margin-bottom:6px;font-size:17px}
 .pencere-notu p{margin:0;font-size:15.5px;color:var(--night-muted)}
+
+.magazalar{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.magaza{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:12px;background:#0B0B0B;color:#F3F6FB;border:1px solid rgba(243,246,251,.18);cursor:default;user-select:none;line-height:1.1}
+.magaza svg{width:26px;height:26px;flex:none}
+.magaza span{display:flex;flex-direction:column;font-weight:800;font-size:17px}
+.magaza small{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--lime)}
