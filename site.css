@@ -52,6 +52,7 @@ p{margin:0}
 .not{font-size:15px}
 .ornekler{display:flex;flex-wrap:wrap;gap:8px;font-size:15px}
 .ornekler a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;border:1.5px solid currentColor;text-decoration:none;font-weight:600}
+.ornekler > span{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;border:1.5px solid currentColor;font-weight:600}
 .ornekler a:hover{background:var(--ink,var(--day-ink));color:var(--bot,#fff)}
 
 /* Sohbet balonları */
